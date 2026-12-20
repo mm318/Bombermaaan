@@ -6,7 +6,8 @@
 
     .dependencies = .{
         .sdl = .{
-            .path = "../sdl2",
+            .url = "git+https://github.com/mm318/SDL-zig.git?ref=release-2.32.x#e5327f05de8e0fd22c9cdd3da3f9ee4e0635c893",
+            .hash = "SDL-2.32.10-fWP2UVKa1ABosF__b98p4kk9SxJ1JwO2xDx_zaCatFhX",
         },
     },
 

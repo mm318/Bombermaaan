@@ -122,8 +122,9 @@ The original Bombermaaan project is hosted on SourceForge.net.
 
 ## Compiling
 
-Use Zig 0.17.1. SDL 2.32.10 is vendored in `deps/sdl2`. See
-[the SDL dependency README](deps/sdl2/README.md) for provenance and local patches.
+Use Zig 0.17.1. SDL 2.32.10 is fetched from the shared [SDL-zig](https://github.com/mm318/SDL-zig/tree/release-2.32.x)
+package at the commit pinned in the root and SDL add-on manifests. Its README
+records provenance and platform configuration.
 
 On Ubuntu, install the native build dependencies:
 
@@ -148,7 +149,7 @@ zig build -Doptimize=safe run
 
 #### Targeting Web Browser
 
-Install the pinned Emscripten 7.0.0 SDK into `zig-pkg` first:
+Install the pinned Emscripten 7.0.5 SDK into `zig-pkg` first:
 
 ```bash
 zig build install-emsdk

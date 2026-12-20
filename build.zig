@@ -193,7 +193,7 @@ fn emLinkStep(b: *Build, emsdk: *Build.Dependency, lib: *Build.Step.Compile, opt
         "-sSTACK_SIZE=16MB",
         "-sFULL_ES3=1",
     });
-    empp.addPrefixedFileArg("--shell-file=", b.path("web_assets/shell_minimal.html"));
+    empp.addPrefixedFileArg("--shell-file=", b.path("web_assets/shell.html"));
     empp.addArtifactArg(lib);
     for (lib.getCompileDependencies(false)) |dependency| {
         if (dependency != lib and dependency.kind == .lib) empp.addArtifactArg(dependency);
